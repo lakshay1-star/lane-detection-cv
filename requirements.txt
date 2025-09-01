@@ -1,0 +1,10 @@
+Computer Vision and numerical libraries
+opencv-python==4.9.0.80
+numpy==1.26.4
+
+Visualization
+matplotlib==3.8.4
+
+Jupyter environment
+jupyterlab==4.2.0
+notebook
